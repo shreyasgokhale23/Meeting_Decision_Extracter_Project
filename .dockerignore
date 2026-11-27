@@ -1,0 +1,9 @@
+.git
+**/node_modules
+**/.next
+**/__pycache__
+**/.pytest_cache
+**/venv
+**/.venv
+ai/data/recordings
+backend/uploads
